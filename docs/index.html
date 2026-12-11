@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Newton: physics checks for hardware designs</title>
+<meta name="description" content="Newton checks hardware designs against the laws of physics. Built by Stanislav Byriukov, solo, for a Moon hardware company.">
+<style>
+  :root { --ink:#16181d; --muted:#5b6270; --line:#e3e6eb; --accent:#1f4fd1; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:#fff; color:var(--ink);
+         font: 18px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 56px 28px 64px; }
+  h1 { font-size: 40px; line-height:1.15; margin: 0 0 6px; letter-spacing: -0.01em; }
+  .sub { color: var(--muted); margin: 0 0 36px; font-size: 19px; }
+  h2 { font-size: 15px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted);
+       margin: 36px 0 10px; font-weight: 600; }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 22px; }
+  li { margin: 0 0 10px; }
+  a { color: var(--accent); }
+  .contact { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--line); }
+  .small { color: var(--muted); font-size: 15px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Newton</h1>
+  <p class="sub">An AI that checks hardware designs against the laws of physics.</p>
+
+  <h2>The goal</h2>
+  <p>I want to build hardware for the Moon. Newton is the engine of that Moon hardware company: it judges a design by the laws of physics, so a wrong number is caught before anything is built.</p>
+
+  <h2>What Newton does</h2>
+  <p>Newton is a deterministic physics engine. Each law is a card with a formula, units, a cited source and named assumptions. Given a claim and its inputs, it says whether the claim holds, fails, lacks a named input, or is not covered by any card. It does not guess.</p>
+
+  <h2>Public proof</h2>
+  <p>The worked cases are public in <a href="https://github.com/StanByriukov02/newton-demo">github.com/StanByriukov02/newton-demo</a>. Every number there is a Newton card output.</p>
+  <ul>
+    <li><strong>A frozen truss test.</strong> Newton scored 10/10 on ten small trusses, some of them mechanisms that cannot carry the load. The test hash was committed publicly on 10 Dec 2026, with an OpenTimestamps proof. No language model has been run on it yet.</li>
+    <li><strong>An LLM picks a hover power.</strong> A language model chose 8.83 W for a hexacopter in hover. Newton computed the physical floor, 93.878 W, and rejected it. After feedback, the model revised to 93.88 W, and Newton accepted it.</li>
+    <li><strong>Published documents, checked blind.</strong> Newton found a printed wet mass that did not match propellant plus dry mass (1,027 g against 1,079 g) and a battery capacity that did not match its modules (20.0 kWh against 22 kWh); both vendors confirmed typos. On a lunar lander paper it showed that the most loaded footpad carries at least 1.696 kN; the author confirmed the 1.3 kN was a joint force.</li>
+    <li><strong>A sealed prediction that missed.</strong> Asked to design a Mars scout helicopter from requirements only, Newton picked a single rotor of 1.902 m. The flown Ingenuity is coaxial, 1.21 m. We recorded the miss and added the missing physics as new cards.</li>
+  </ul>
+
+  <h2>Who builds it</h2>
+  <p>I am Stanislav Byriukov. I have built Newton solo with AI agents since September 2026, with no funding. I keep building either way.</p>
+
+  <div class="contact">
+    <p>Contact: <a href="mailto:stanislav.byriukov.research@gmail.com">stanislav.byriukov.research@gmail.com</a></p>
+    <p class="small">Draft, 11 Dec 2026.</p>
+  </div>
+</main>
+</body>
+</html>
