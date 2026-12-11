@@ -38,7 +38,7 @@
   <p>The worked cases are public in <a href="https://github.com/StanByriukov02/newton-demo">github.com/StanByriukov02/newton-demo</a>. Every number there is a Newton card output.</p>
   <ul>
     <li><strong>A frozen truss test.</strong> Newton scored 10/10 on ten small trusses, some of them mechanisms that cannot carry the load. The test hash was committed publicly on 10 Dec 2026, with an OpenTimestamps proof. No language model has been run on it yet.</li>
-    <li><strong>An LLM picks a hover power.</strong> A language model chose 8.83 W for a hexacopter in hover. Newton computed the physical floor, 93.878 W, and rejected it. After feedback, the model revised to 93.88 W, and Newton accepted it.</li>
+    <li><strong>An LLM picks a hover power.</strong> A language model chose 8.83 W for a hexacopter in hover. Newton computed the physical floor, 93.878 W, and rejected it. After feedback, the model revised to 93.88 W, and Newton accepted it. The language model here was a small 7B open model, Qwen2.5-7B-Instruct, not a frontier model.</li>
     <li><strong>Published documents, checked blind.</strong> Newton found a printed wet mass that did not match propellant plus dry mass (1,027 g against 1,079 g) and a battery capacity that did not match its modules (20.0 kWh against 22 kWh); both vendors confirmed typos. On a lunar lander paper it showed that the most loaded footpad carries at least 1.696 kN; the author confirmed the 1.3 kN was a joint force.</li>
     <li><strong>A sealed prediction that missed.</strong> Asked to design a Mars scout helicopter from requirements only, Newton picked a single rotor of 1.902 m. The flown Ingenuity is coaxial, 1.21 m. We recorded the miss and added the missing physics as new cards.</li>
   </ul>
@@ -48,7 +48,6 @@
 
   <div class="contact">
     <p>Contact: <a href="mailto:stanislav.byriukov.research@gmail.com">stanislav.byriukov.research@gmail.com</a></p>
-    <p class="small">Draft, 11 Dec 2026.</p>
   </div>
 </main>
 </body>
